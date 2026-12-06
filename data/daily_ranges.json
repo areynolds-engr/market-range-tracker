@@ -5590,6 +5590,25 @@
       "status": "complete",
       "provider": "Twelve Data",
       "updated_at": "2026-12-05T21:38:43+00:00"
+    },
+    {
+      "date": "2026-12-05",
+      "symbol": "BTCUSD",
+      "window_start": "2026-12-05T08:00:00-America/New_York",
+      "window_end": "2026-12-05T08:30:00-America/New_York",
+      "open": 41328.11,
+      "high": 42096.75,
+      "low": 40832.87,
+      "close": 41935.43,
+      "range": 1263.88,
+      "range_percent": 3.058161,
+      "high_time": "2026-12-05T08:26:00-05:00",
+      "low_time": "2026-12-05T08:09:00-05:00",
+      "high_before_low": false,
+      "bar_count": 30,
+      "status": "complete",
+      "provider": "Twelve Data",
+      "updated_at": "2026-12-06T21:34:14+00:00"
     }
   ]
 }
